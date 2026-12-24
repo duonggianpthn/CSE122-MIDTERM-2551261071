@@ -135,3 +135,116 @@ nav a:hover, .price, #cart-total {
     font-size: 18px;
     font-weight: bold;
 }
+
+
+/* 2. Chia giỏ hàng và đặt hàng thành 2 cột */
+.two-cols {
+    display: grid;
+    grid-template-columns: 5fr 3fr;  /*chia tỉ lệ 5-3 */
+    gap: 20px;
+    padding: 30px 8%;
+    background: #fff8ef;
+}
+
+
+/* giỏ hàng */
+
+#cart {
+    min-width: 0;
+    background: white;
+    padding: 18px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;     /*gộp 2 viền thành 1 */
+    font-size: 14px;
+}
+
+th, td {
+    padding: 12px 8px;
+    text-align: left;
+    white-space: nowrap;   /* giữ giá và tên sản phẩm trên 1 dòng */ 
+}
+
+.table th {
+    background: #f0f3f5;
+}
+
+/* Tổng tiền */
+.cart-bottom h3 {               /* căn với nút xóa */
+    margin: 0;
+}
+
+/* Nút xóa giỏ hàng */
+.cart-bottom button {
+    background: white;
+    color: #666;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/*  đặt hàng */
+
+#checkout {
+    background: white;
+    padding: 18px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+#order-form {
+    display: flex;
+    flex-direction: column;             /* xếp con từ trên xuống */
+}
+label {
+    font-size: 14px;
+    font-weight: bold;
+}
+.form-control {
+    width: 100%;
+    padding: 11px;
+    margin: 5px 0 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+/* cuối trang */
+
+footer {
+    background: #48240f;
+    color: white;
+    padding: 20px 8%;
+    font-size: 14px;
+    text-align: left;
+}
+
+.footer-top {
+    gap: 20px;
+    display: flex;
+    justify-content: space-between;     /* chia đều chỗ */
+}
+footer hr {
+    border: 1px solid #cccccc;
+}
+.cuoicung {
+    text-align: center;
+}
+@media (max-width: 768px) {
+    .product-list, .two-cols {
+        grid-template-columns: 1fr;
+    }
+    header, .footer-top {
+        flex-direction: column;
+        text-align: center;
+    }
+    nav a {
+        margin: 0 5px;
+    }
+    .banner-text {
+        width: 84%;
+        top: 20%;
+    }
+}
