@@ -16,3 +16,122 @@ a {
 
 h2, h3 { margin: 0 0 15px; font-weight: bold; }
 h3 { font-size: 20px; }
+
+h2 {
+    font-size: 22px;
+    color: #48240f;
+}
+/* header */
+header, .cart-bottom {
+    display: flex;     /* Giúp xếp phần tử con thành hàng ngang */
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+header {
+    padding: 12px 8%;
+}
+.logo { height: 50px; width: auto; }
+
+.cart-link {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+#cart-count {
+    background: #97400b;
+    color: white;
+    padding: 3px 7px;
+    border-radius: 50%;
+}
+
+nav a {
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover, .price, #cart-total {
+    color: #97400b;
+}
+
+.banner {
+    position: relative;   /* Lấy banner làm mốc đặt chữ */
+}
+
+.banner img {
+    filter: brightness(65%);
+    width: 100%;
+    height: 400px;
+    object-fit: cover;     /* Giữ tỷ lệ ảnh và cắt để không bị tràn khung */
+}
+.banner-text {
+    position: absolute;    /* cho chữ đè trên ảnh */
+    top: 28%;
+    left: 8%;
+    width: 45%;
+    color: white;
+}
+
+
+.banner h1 {
+    font-weight: bold;
+}
+
+.btn-main, button {
+    font-weight: bold;
+    display: inline-block;       /* Cho phép nằm cùng dòng và đặt kích thước như một hộp */
+    background: #97400b;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 10px; 
+}
+.btn-main:hover, button:hover {
+    background: #713006;
+    color: white;
+}
+
+/* sản phẩm *//* 1. Khu vực sản phẩm */
+
+#catalog {
+    padding: 30px 8%;
+}
+
+#catalog h2 {
+    font-size: 30px;
+    text-align: center;
+}
+
+/* Chia 3 sản phẩm thành 3 cột */
+.product-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+/* Trang trí từng sản phẩm */
+.card {
+    background: white;
+    padding: 18px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.card img {
+    height: 190px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+.card button {
+    margin-top: auto;
+    width: 100%;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+}
