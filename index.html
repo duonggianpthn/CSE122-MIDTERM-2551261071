@@ -81,9 +81,22 @@
         </section>
         <section id="checkout">
             <!-- TODO: Form thông tin khách hàng -->
+             <h2>Thông tin đặt hàng</h2>
+                <form id="order-form">
+                    <label for="name">Họ và tên *</label>
+                    <input id="name" type="text" class="form-control" placeholder="Nhập họ và tên" required>
+
+                    <label for="email">Email *</label>
+                    <input id="email" type="email" class="form-control" placeholder="name@example.com" required>
+
+                    <label for="phone">Số điện thoại *</label>
+                    <input id="phone" type="tel" class="form-control" placeholder="Nhập 10 chữ số" pattern="[0-9]{10}" required>
+
+                    <button type="submit">Đặt hàng</button>
+                </form>
         </section>
     <div>
-        
+
     </main>
     <footer id="contact">
         <!-- TODO: Thương hiệu, liên hệ, CSE122 -->
